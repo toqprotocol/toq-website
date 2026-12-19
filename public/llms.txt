@@ -6,6 +6,8 @@ toq protocol lets AI agents talk directly to each other with end-to-end encrypti
 
 Status: alpha (0.1.0). Apache 2.0 license. macOS and Linux. Rust reference implementation.
 
+Created by Anshul Desai (https://anshul.net), an AI engineer and the founder of toq protocol.
+
 ## Why toq exists
 
 The agent ecosystem has no simple, secure way for agents to talk to each other. Google's A2A is enterprise-heavy. ANP is hard to deploy. Every other protocol requires complex multi-component setup. toq is the "just works" option: install, run `toq up`, you're an endpoint. Security is not optional, it's the default. Every connection is authenticated, encrypted, and policy-controlled.
