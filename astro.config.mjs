@@ -27,6 +27,7 @@ export default defineConfig({
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://toq.dev/og.png' } },
 				{ tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
 				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://toq.dev/og.png' } },
+				{ tag: 'script', attrs: { type: 'application/ld+json' }, content: "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://toq.dev/#org\",\"name\":\"toq protocol\",\"url\":\"https://toq.dev/\",\"logo\":\"https://toq.dev/favicon.svg\",\"description\":\"The open-source protocol for secure agent-to-agent communication.\",\"sameAs\":[\"https://github.com/toqprotocol\",\"https://x.com/toqprotocol\"],\"founder\":{\"@type\":\"Person\",\"@id\":\"https://anshul.net/#person\",\"name\":\"Anshul Desai\",\"url\":\"https://anshul.net/\",\"jobTitle\":\"AI Engineer\",\"sameAs\":[\"https://www.linkedin.com/in/anshuldesai\",\"https://github.com/AnshulDesai\"]}}" },
 				{ tag: 'link', attrs: { rel: 'preload', href: '/fonts/DMSans-latin.woff2', as: 'font', type: 'font/woff2', crossorigin: true } },
 				{ tag: 'link', attrs: { rel: 'preload', href: '/fonts/DMMono-Regular.woff2', as: 'font', type: 'font/woff2', crossorigin: true } },
 				{ tag: 'link', attrs: { rel: 'preload', href: '/fonts/AppleGaramond.woff2', as: 'font', type: 'font/woff2', crossorigin: true } },
